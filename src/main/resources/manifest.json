@@ -1,0 +1,19 @@
+{
+    "Group": "ThatGravyBoat",
+    "Name": "HyConfig",
+    "Version": "1.0.0",
+    "Description": "",
+    "Authors": [
+        {
+            "Name": "ThatGravyBoat"
+        }
+    ],
+    "Website": "https://www.curseforge.com/hytale/mods/hyconfig",
+    "ServerVersion": "*",
+    "Dependencies": {
+    },
+    "OptionalDependencies": {},
+    "DisabledByDefault": false,
+    "Main": "tech.thatgravyboat.hyconfig.HyConfigPlugin",
+    "IncludesAssetPack": true
+}

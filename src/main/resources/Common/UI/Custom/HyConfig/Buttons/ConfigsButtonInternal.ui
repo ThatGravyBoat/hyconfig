@@ -1,0 +1,9 @@
+$C = "../../Common.ui";
+
+$C.@CancelTextButton #ConfigButton {
+    @Anchor = (Bottom: 5);
+    @Text = "";
+
+    TooltipText: "This config is an internal Hytale module config. Editing it may cause unexpected behavior. Proceed with caution.";
+    TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+}

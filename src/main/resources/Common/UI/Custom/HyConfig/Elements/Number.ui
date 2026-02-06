@@ -1,0 +1,14 @@
+$C = "../../Common.ui";
+$B = "BaseElement.ui";
+
+Group {
+    Padding: $B.@EntryPadding;
+    Background: $B.@EntryBackground;
+    Anchor: $B.@EntryAnchor;
+
+    $B.@Title #Title {}
+
+    $C.@NumberField #Component {
+        Anchor: (Right: 0, Width: 100, Height: 22);
+    }
+}

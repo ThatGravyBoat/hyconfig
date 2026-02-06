@@ -1,0 +1,6 @@
+$C = "../../Common.ui";
+
+$C.@TextButton #ConfigButton {
+    @Anchor = (Bottom: 5);
+    @Text = "";
+}

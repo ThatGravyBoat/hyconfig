@@ -1,0 +1,35 @@
+$C = "../Common.ui";
+
+SceneBlur {}
+
+$C.@PageOverlay {
+
+  $C.@Container {
+    Anchor: (Width: 700 - $C.@FullPaddingValue * 2, Height: 600);
+
+    #Title {
+      Group {
+        $C.@Title #TitleText {
+          @Text = "Configurations";
+        }
+      }
+
+      $C.@HeaderSearch {}
+    }
+
+    Button #BackButton {
+      Anchor: (Width: 32, Height: 32, Top: -8, Left: -8);
+      Style: (
+        Default: (Background: "Textures/ContainerBackButton.png"),
+        Hovered: (Background: "Textures/ContainerBackButtonHovered.png"),
+        Pressed: (Background: "Textures/ContainerBackButtonPressed.png"),
+        Sounds: $C.@ButtonsCancel
+      );
+    }
+
+    Group #Content {
+        LayoutMode: TopScrolling;
+        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+    }
+  }
+}

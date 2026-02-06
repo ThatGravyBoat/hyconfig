@@ -1,0 +1,40 @@
+$C = "../Common.ui";
+$S = "../Sounds.ui";
+
+SceneBlur {}
+
+$C.@PageOverlay {
+
+  $C.@Container {
+    Anchor: (Width: 400 - $C.@FullPaddingValue * 2, Height: 600);
+
+    #Title {
+      LayoutMode: Right;
+
+      $C.@HeaderSearch {}
+
+      CheckBox #Filter {
+        Anchor: (Width: 22, Height: 22, Left: -5, Right: 15);
+        Style: (
+          Unchecked: (
+            DefaultBackground: (TexturePath: "Textures/Filter.png"),
+            HoveredBackground: (TexturePath: "Textures/Filter.png"),
+            PressedBackground: (TexturePath: "Textures/Filter.png"),
+            ChangedSound: (SoundPath: $S.@Untick, Volume: 6)
+          ),
+          Checked: (
+            DefaultBackground: (TexturePath: "Textures/FilterSelected.png"),
+            HoveredBackground: (TexturePath: "Textures/FilterSelected.png"),
+            PressedBackground: (TexturePath: "Textures/FilterSelected.png"),
+            ChangedSound: (SoundPath: $S.@Tick, Volume: 6)
+          )
+        );
+      }
+    }
+
+    Group #Content {
+        LayoutMode: TopScrolling;
+        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+    }
+  }
+}

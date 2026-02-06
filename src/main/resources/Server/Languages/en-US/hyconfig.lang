@@ -1,0 +1,6 @@
+command.singleplayerOwnerReq = Cannot use this command. This is a singleplayer server and you aren't the owner.
+command.missingPermission = Cannot use this command. You need the HyConfigEditor permission group.
+command.description = Shows the configs available for this server. Allowing you to change certain settings.
+command.add.message = Added {username} to the HyConfigEditor permission group.
+command.remove.message = Removed {username} from the HyConfigEditor permission group.
+command.modify.noAction = No action taken as user was already present/absent in the HyConfigEditor permission group.

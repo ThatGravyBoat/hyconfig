@@ -1,0 +1,14 @@
+$C = "../../Common.ui";
+$B = "BaseElement.ui";
+
+CheckBoxContainer {
+    Padding: $B.@EntryPadding;
+    Background: $B.@EntryBackground;
+    Anchor: $B.@EntryAnchor;
+
+    $B.@Title #Title {}
+
+    $C.@CheckBox #Component {
+        Anchor: (Right: 0, Width: 22, Height: 22);
+    }
+}

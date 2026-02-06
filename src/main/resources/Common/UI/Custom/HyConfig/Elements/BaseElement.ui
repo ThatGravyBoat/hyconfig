@@ -1,0 +1,10 @@
+$C = "../../Common.ui";
+@EntryBackground = PatchStyle(TexturePath: "../../Common/Dropdown.png", Border: 16);
+@EntryPadding = Padding(Full: 10);
+@EntryAnchor = Anchor(Bottom: 5);
+
+@Title = Label {
+    Anchor: (Left: 0);
+    Text: "";
+    TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+};
